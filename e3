@@ -1,0 +1,12 @@
+while not game:IsLoaded() do 
+    task.wait(1.5)
+end
+
+local LocalPlayer = Players.LocalPlayer
+
+while true do 
+    if LocalPlayer == "manofmotion" then do 
+        print("evil man is here, u should run ngl")
+    end
+end
+end
